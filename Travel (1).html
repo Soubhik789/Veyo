@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veyo — Premium Travel Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Travel.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">V</div>
+      <div>
+        <strong>Veyo</strong>
+        <span>Premium travel made simple</span>
+      </div>
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#air">Air</a>
+      <a href="#calculator">Fare Calculator</a>
+      <a href="#book">Book</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy fade-up">
+        <p class="eyebrow">Luxury commuting for ground and air</p>
+        <h1>Move smarter with tiered travel for every journey.</h1>
+        <p class="lede">Veyo blends premium design, fast booking, and transparent pricing across Silver, Gold, and Platinum services.</p>
+        <div class="hero-actions">
+          <a class="btn primary pulse" href="#book">Book now</a>
+          <a class="btn secondary" href="#services">Explore tiers</a>
+        </div>
+      </div>
+
+      <div class="hero-panel floaty">
+        <div class="stat"><span>Ground tiers</span><strong>3</strong></div>
+        <div class="stat"><span>Air tiers</span><strong>3</strong></div>
+        <div class="stat"><span>Responsive UI</span><strong>100%</strong></div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2 class="fade-up">Ground transport</h2>
+      <div class="grid cards">
+        <article class="card reveal">
+          <h3>Silver</h3>
+          <p>Three-wheelers like totos and autos for affordable local rides.</p>
+          <strong>Best for short hops</strong>
+        </article>
+        <article class="card reveal delay-1">
+          <h3>Gold</h3>
+          <p>Two-wheelers for quick, agile city transit and time-sensitive travel.</p>
+          <strong>Best for solo riders</strong>
+        </article>
+        <article class="card reveal delay-2">
+          <h3>Platinum</h3>
+          <p>Four-wheelers from luxury cars to small trucks for passengers and goods.</p>
+          <strong>Best for comfort and cargo</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="air" class="section alt">
+      <h2 class="fade-up">Air travel</h2>
+      <div class="grid cards">
+        <article class="card reveal">
+          <h3>Silver Air</h3>
+          <p>Value-first flights with essential comfort and reliable schedules.</p>
+        </article>
+        <article class="card reveal delay-1">
+          <h3>Gold Air</h3>
+          <p>Elevated service with more flexibility, priority support, and comfort.</p>
+        </article>
+        <article class="card reveal delay-2">
+          <h3>Platinum Air</h3>
+          <p>High-end luxury air travel with premium amenities and exclusivity.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="calculator" class="section calculator-wrap">
+      <div class="fade-up">
+        <h2>Fare calculator</h2>
+        <p>Estimate your total instantly with live tier-based pricing and distance inputs.</p>
+      </div>
+      <form id="fareForm" class="calculator glass">
+        <label>Service tier
+          <select id="serviceType">
+            <option value="silver-ground">Silver Ground</option>
+            <option value="gold-ground">Gold Ground</option>
+            <option value="platinum-ground">Platinum Ground</option>
+            <option value="silver-air">Silver Air</option>
+            <option value="gold-air">Gold Air</option>
+            <option value="platinum-air">Platinum Air</option>
+          </select>
+        </label>
+        <label>Distance (km)
+          <input id="distance" type="number" min="1" step="0.1" value="10" />
+        </label>
+        <button class="btn primary glow" type="submit">Calculate fare</button>
+        <div id="fareResult" class="result">Estimated fare: ₹0</div>
+      </form>
+    </section>
+
+    <section id="book" class="section booking">
+      <h2 class="fade-up">Book a ride</h2>
+      <form id="bookingForm" class="booking-form glass">
+        <input type="text" placeholder="Your name" required />
+        <input type="tel" placeholder="Phone number" required />
+        <input type="text" placeholder="Pickup location" required />
+        <input type="text" placeholder="Destination" required />
+        <select required>
+          <option>Silver</option>
+          <option>Gold</option>
+          <option>Platinum</option>
+        </select>
+        <button class="btn primary glow" type="submit">Confirm booking</button>
+      </form>
+      <p id="bookingMessage" class="message"></p>
+    </section>
+  </main>
+
+  <script src="Travel.js"></script>
+</body>
+</html>
